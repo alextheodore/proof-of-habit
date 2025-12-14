@@ -1,20 +1,54 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🎮 Proof of Habit — Reward-Based On-Chain Game on IOTA
 
-# Run and deploy your AI Studio app
+Proof of Habit is a **unique on-chain dApp built on the IOTA network** that gamifies daily habits and rewards user consistency with tokens.  
+The project demonstrates how **Move smart contracts**, **object ownership**, and **secure reward logic** can be combined to build a fair and extensible Web3 game.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1kx2i9JykWPvw-wEEfezhxEanhjROyIDb
+## 🚀 Overview
 
-## Run Locally
+Users create a **Habit object** on-chain and perform daily check-ins.  
+Maintaining streaks increases their level, which unlocks **token rewards** that can be claimed securely and transparently.
 
-**Prerequisites:**  Node.js
+The system is designed to:
+- Prevent cheating and double-claiming
+- Encourage long-term engagement
+- Be simple, verifiable, and extensible
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ✨ Key Features
+
+- 🧠 **On-chain habit tracking**
+- 🔥 **Daily streak & level system**
+- 🎁 **Token rewards based on milestones**
+- 🔐 **Owner-only actions (secure by design)**
+- 📦 **Object-based architecture (IOTA Move)**
+- 🧪 **Deployed on IOTA Testnet**
+
+---
+
+## 🏗️ Architecture
+
+### Smart Contracts
+- **Habit Manager**
+  - Creates and manages Habit objects
+  - Handles daily check-ins
+  - Emits events for off-chain indexing
+
+- **Reward System**
+  - Calculates rewards based on levels
+  - Prevents double reward claims
+  - Designed for future fungible token integration
+
+### Core Objects
+
+```move
+struct Habit has key {
+    id: UID,
+    owner: address,
+    name: String,
+    streak: u64,
+    last_checkin_day: u64,
+    level: u8,
+}
