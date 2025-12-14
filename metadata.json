@@ -1,0 +1,8 @@
+{
+  "name": "Proof-of-Habit",
+  "description": "A gamified habit tracker simulating an IOTA Move dApp. Users mint Habit objects, check in daily with AI-verified proof, and build on-chain streaks and levels.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
