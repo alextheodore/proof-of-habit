@@ -1,11 +1,10 @@
-<img width="1883" height="948" alt="image" src="https://github.com/user-attachments/assets/070c1bd9-5b81-4bd2-a877-3e71758dc317" /># 🎮 Proof of Habit — Reward-Based On-Chain Game on IOTA
+<img width="1883" height="948" alt="image" src="https://github.com/user-attachments/assets/070c1bd9-5b81-4bd2-a877-3e71758dc317" /># 
+🎮 Proof of Habit — Reward-Based On-Chain Game on IOTA
 
 Proof of Habit is a **unique on-chain dApp built on the IOTA network** that gamifies daily habits and rewards user consistency with tokens.  
 The project demonstrates how **Move smart contracts**, **object ownership**, and **secure reward logic** can be combined to build a fair and extensible Web3 game.
 
 ---
-
-<img width="1883" height="948" alt="image" src="https://github.com/user-attachments/assets/23a26552-b72c-4b41-9574-a243929085e0" />
 
 
 ## 🚀 Overview
